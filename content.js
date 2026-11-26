@@ -120,14 +120,14 @@ window.SITE = {
      PHOTO HATANI: poori line delete kar dein.
      file: "" khali ho to design texture dikhega (jab tak asli photo na aaye). */
   gallery: [
-    { file: "", category: "gypsum",    title: "Living room false ceiling, JVC" },
-    { file: "", category: "painting",  title: "Villa repaint, Al Barsha" },
-    { file: "", category: "carpentry", title: "Built-in wardrobe, Dubai Marina" },
-    { file: "", category: "gypsum",    title: "Office partition, Business Bay" },
-    { file: "", category: "tiling",    title: "Bathroom tiling, Al Nahda" },
-    { file: "", category: "carpentry", title: "Wood flooring, Arabian Ranches" },
-    { file: "", category: "painting",  title: "Feature wall, Downtown" },
-    { file: "", category: "other",     title: "AC servicing, Deira" }
+    { file: "images/gallery-1.jpg", category: "gypsum",    title: "Living room false ceiling, JVC" },
+    { file: "images/gallery-2.jpg", category: "painting",  title: "Villa repaint, Al Barsha" },
+    { file: "images/gallery-3.jpg", category: "carpentry", title: "Built-in wardrobe, Dubai Marina" },
+    { file: "images/gallery-4.jpg", category: "gypsum",    title: "Office partition, Business Bay" },
+    { file: "images/gallery-5.jpg", category: "tiling",    title: "Bathroom tiling, Al Nahda" },
+    { file: "images/gallery-6.jpg", category: "carpentry", title: "Wood flooring, Arabian Ranches" },
+    { file: "images/gallery-7.jpg", category: "painting",  title: "Feature wall, Downtown" },
+    { file: "images/gallery-8.jpg", category: "other",     title: "AC servicing, Deira" }
   ],
 
   /* ---------- AREAS WE COVER ---------- */
