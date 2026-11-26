@@ -46,7 +46,7 @@ window.SITE = {
       text: "Flat and designer false ceilings, cove lighting pockets, bulkheads and light partitions for villas, apartments, offices and shops.",
       intro: "A good ceiling changes the whole room. We design and fit gypsum false ceilings, bulkheads and partition walls with clean joints, a level finish and neat light cut-outs, ready for paint.",
       points: ["False ceiling & bulkheads", "Gypsum partition walls", "Cove & hidden light details", "Access panels & repairs"],
-      image: "",
+      image: "images/gypsum.jpg",
       types: [
         { title: "Designer false ceilings", text: "Layered and stepped ceilings with cove lighting, curtain pelmets and spot-light cut-outs." },
         { title: "Gypsum partitions", text: "Light partition walls to split rooms, make offices or build a TV wall, with insulation if needed." },
@@ -66,7 +66,7 @@ window.SITE = {
       text: "Doors, wardrobes, kitchen cabinet repairs, skirting and wood or laminate flooring, measured on site and fitted by our own carpenters.",
       intro: "From a squeaking door to a full built-in wardrobe, our carpenters measure on site and build to fit your space. We also lay wood and laminate floors with proper levelling and skirting.",
       points: ["Doors & frames", "Wardrobes & cabinets", "Wood & laminate flooring", "Skirting & shelving"],
-      image: "",
+      image: "images/carpentry.jpg",
       types: [
         { title: "Built-in wardrobes", text: "Made to the size of your wall with shelves, hanging space and soft-close doors." },
         { title: "Doors & frames", text: "New doors, frame repairs, locks, hinges and doors that no longer close properly." },
@@ -86,7 +86,7 @@ window.SITE = {
       text: "Interior and exterior painting with proper wall prep, crack filling and two-coat finish. Furniture covered, floors protected.",
       intro: "Painting looks simple until it is done badly. We fill cracks, sand and prime before we paint, cover your furniture and floors, and leave the place clean when we finish.",
       points: ["Interior & exterior paint", "Move-in / move-out repaint", "Wallpaper fixing", "Crack & damp patch repair"],
-      image: "",
+      image: "images/painting.jpg",
       types: [
         { title: "Apartment & villa repaint", text: "Full repaint for move-in, move-out or a fresh look, done room by room." },
         { title: "Feature walls", text: "Bold colour, textured paint or wallpaper on one wall to lift the room." },
