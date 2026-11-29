@@ -18,7 +18,7 @@ window.SITE = {
     nameArabic: "مؤسسة هارميش سينغ للخدمات الفنية",
     address: "Office 1912, Business Bay, Dubai, UAE",
     mapQuery: "Business Bay, Dubai",              // Google Map isi se banega
-    email: "harmeshsingh038@gmail.com",
+    email: "info@hstechnicaluae.com",
     hours: "Saturday to Thursday, 8 am to 8 pm",   // client se confirm karein
     mainWhatsapp: "971557684156",                  // quote form isi number pe jayega (+ aur space ke bagair)
     mainPhone: "+971 55 768 4156",
